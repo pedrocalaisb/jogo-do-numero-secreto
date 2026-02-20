@@ -71,4 +71,4 @@ function reiniciarJogo(){
 
 
 
-
+//FKJHSALKJDFHDSAJLKJLKJLKJLKHGFDJGHFDgit add
